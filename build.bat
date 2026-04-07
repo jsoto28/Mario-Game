@@ -1,0 +1,1 @@
+javac Game.java View.java Controller.java Brick.java Model.java Json.java Mario.java Sprite.java CoinBlock.java Coin.java
